@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_chrono"
+        android:title="@string/nav_calculate" />
+    <item
+        android:id="@+id/nav_goals"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/nav_sleep" />
+    <item
+        android:id="@+id/nav_tips"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/nav_statistic" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_user"
+        android:title="@string/nav_profile" />
+    <item
+        android:id="@+id/placeholder"
+        android:title="" />
+</menu>

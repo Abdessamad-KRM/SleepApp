@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387214143830",
+    "project_id": "sleepapp-685ea",
+    "storage_bucket": "sleepapp-685ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387214143830:android:ccbe95d765fdf2a609e6f7",
+        "android_client_info": {
+          "package_name": "com.example.sleepapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf687rSSd6DI6MpZKcqkxDFacuijKzYKE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

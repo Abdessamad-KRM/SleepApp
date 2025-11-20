@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gn_midnight">#090F1F</color>
+    <color name="gn_dusk">#2D1A22</color>
+
+    <color name="gn_salmon_start">#E76567</color>
+    <color name="gn_salmon_end">#FF9E89</color>
+
+    <color name="gn_text_white">#FFFFFF</color>
+    <color name="gn_text_grey">#8F94A5</color>
+    <color name="gn_surface">#1E1E1E</color>
+
+    <color name="premium_text_primary">@color/gn_text_white</color>
+    <color name="premium_text_secondary">@color/gn_text_grey</color>
+
+    <color name="premium_bg_start">@color/gn_midnight</color>
+    <color name="premium_bg_end">@color/gn_salmon_start</color>
+    <color name="premium_card_background">#252A3A</color>
+
+    <color name="premium_progress_track">#2C2C2C</color>
+    <color name="premium_accent_red">#FF5252</color>
+    <color name="premium_accent_green">@color/gn_salmon_start</color>
+</resources>
